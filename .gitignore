@@ -1,0 +1,9 @@
+# 运行产物（9 张图等）不入库
+out/
+# 画风参考图不随包分发
+references/
+# 临时文件
+*.miora
+*.pyc
+__pycache__/
+.env

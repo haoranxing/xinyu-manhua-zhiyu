@@ -1,0 +1,19 @@
+{
+  "title": "把日子过慢一点",
+  "character_species": "小水獭",
+  "character_setting": "一只圆滚滚的原创小水獭，浅棕毛色、圆耳朵、豆豆眼、短尾巴，脖子系一条芥末黄小围巾，其他装扮不变，只换动作和表情",
+  "scarf_color": "芥末黄",
+  "width": 1080,
+  "height": 1440,
+  "grid": [
+    {"n": 1, "stage": "起·开场", "title": "喝完这杯热的", "line1": "早上先别急着赶路", "line2": "把身体慢慢唤醒", "action": "坐着捧热饮", "props": "马克杯、小盆栽", "background": "窗", "warmth": "弱", "ratio": "40%"},
+    {"n": 2, "stage": "承·进入", "title": "去楼下走走", "line1": "阳光好的时候出门", "line2": "让风把烦恼吹散", "action": "背小包走路", "props": "背包、树叶", "background": "树", "warmth": "弱", "ratio": "40%"},
+    {"n": 3, "stage": "承·展开", "title": "买一束小花", "line1": "不用等什么节日", "line2": "房间一下就亮了", "action": "捧花闻花", "props": "花束、玻璃瓶", "background": "窗", "warmth": "弱", "ratio": "40%"},
+    {"n": 4, "stage": "承·展开", "title": "累了就躺一会儿", "line1": "休息不是偷懒", "line2": "天不会因为你停下就塌", "action": "躺着放空", "props": "抱枕、手机", "background": "床", "warmth": "弱", "ratio": "40%"},
+    {"n": 5, "stage": "中心锚点", "title": "好好吃饭", "line1": "把日子过慢一点", "line2": "从照顾好自己开始", "action": "坐着大口吃东西", "props": "一碗饭、筷子", "background": "窗", "warmth": "最暖最亮", "ratio": "50%"},
+    {"n": 6, "stage": "转·延续", "title": "把烦恼写下来", "line1": "写在纸上看看", "line2": "好像就小了一半", "action": "坐着写字", "props": "笔记本、笔", "background": "窗", "warmth": "中", "ratio": "40%"},
+    {"n": 7, "stage": "转·延续", "title": "下雨天不出门", "line1": "窝在家里看书", "line2": "也是一种很好的安排", "action": "窝着看书", "props": "书、毯子", "background": "窗", "warmth": "中", "ratio": "40%"},
+    {"n": 8, "stage": "转·延续", "title": "一个人待着", "line1": "听听喜欢的歌", "line2": "安静不是孤单", "action": "躺着听歌", "props": "耳机、音符", "background": "床", "warmth": "中", "ratio": "40%"},
+    {"n": 9, "stage": "合·回扣", "title": "今天也辛苦了", "line1": "慢下来的一天很好", "line2": "早点睡，明天见", "action": "躺床上打哈欠", "props": "被子、月亮", "background": "床", "warmth": "中", "ratio": "40%"}
+  ]
+}
