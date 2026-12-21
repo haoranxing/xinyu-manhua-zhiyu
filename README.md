@@ -12,6 +12,23 @@
 
 放好后，在对话里说「**治愈漫画** / **九张治愈漫画** / **小水獭漫画** / **橘猫漫画**」等即可触发。
 
+### 非 WorkBuddy 平台怎么用
+
+本技能的核心是「SKILL.md + 模板 + 纯 Python 脚本」，**不依赖 WorkBuddy 专有能力**，其他 AI 工具也能用：
+
+| 平台 | 做法 |
+|---|---|
+| **Claude Code / Claude 桌面** | 解压到 `~/.claude/skills/xinyu-manhua-zhiyu/`（格式与 WorkBuddy 基本一致，多数情况可直接识别触发） |
+| **Cursor / VS Code Copilot 等 IDE** | 无自动触发机制：把 `SKILL.md` 作为规则/上下文文件，或在项目里放 `AGENTS.md` 指向它，对话时手动要求「按 xinyu-manhua-zhiyu 流程做」 |
+| **网页版 AI 对话（ChatGPT 等）** | 把 `SKILL.md` + 对应模板（制作单模板/提示词模板）粘进对话当指令，手动走两阶段流程 |
+
+通用前置条件（任选一个平台都要满足）：
+1. 自己准备 **Agnes API Key**，设为环境变量 `AGNES_TOKEN`（脚本调 `api.agnes-ai.cn` / `agnes-image-2.5-flash`，Key 不在包里）。
+2. 生成图片的机器要能访问 `api.agnes-ai.cn`。
+3. `validate_brief.py` / `build_prompts.py` 是纯 Python 脚本，任何平台、任何系统都能跑（只需 Python 3）。
+
+> 说明：自动触发只在支持 Skill 目录的平台（WorkBuddy、Claude 等）生效；其他平台需手动启动，但流程、模板、验收关卡完全一样。
+
 ## 示例（橘猫 · 学小猫过周末）
 
 一套完整产出：9 张独立 3:4 图，同一只橘猫、同一条芥末黄围巾，中心格最暖。图在 `examples/橘猫-学小猫过周末/`。
